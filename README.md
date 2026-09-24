@@ -3,7 +3,7 @@
 <p align="center">Cardápio de hamburgueria artesanal no Jd. Guaraú/SP</p>
 
 <p align="center">
-  <a href="https://santanadesouzanicolas32-sketch.github.io/sIMULACAOBURGERINHO/"><strong>🌐 Ver projeto online</strong></a>
+  <a href="https://santanadesouzanicolas32-sketch.github.io/o-burgueirinho/"><strong>🌐 Ver projeto online</strong></a>
 </p>
 
 ---
@@ -31,8 +31,8 @@
 ## 🚀 Como rodar localmente
 
 ```bash
-git clone https://github.com/santanadesouzanicolas32-sketch/sIMULACAOBURGERINHO.git
-cd sIMULACAOBURGERINHO
+git clone https://github.com/santanadesouzanicolas32-sketch/o-burgueirinho.git
+cd o-burgueirinho
 # abra o index.html no navegador ou use a extensão Live Server do VS Code
 ```
 
